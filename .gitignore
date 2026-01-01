@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Zephyr build
+.west/
+zephyr/.git/
+bootloader/
+modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+*.egg-info/
+
+# Editor
+*.swp
+*~
+.vscode/
+.idea/
+
+# Output
+output/
+*.jpg
+*.png
+*.bmp
+!test_images/*.jpg
+!test_images/*.png
+
+# Personal notes
+*TODO*
+*PRIVATE*
+*NOTES*
+
